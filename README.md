@@ -7,7 +7,7 @@
 
 ## <p> Sobre o Projeto </p>
 
-Diciplina:  **Infraestrutura de Comunicação** \
+Diciplina:  **Infraestrutura de Comunicação** 
 
 Criação de uma pequena infraestrutura LAN no packet Tracer utilizando:
 - 3 PCs (LAN-1 , LAN-2 , LAN-3)
